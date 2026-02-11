@@ -1,0 +1,8 @@
+download dataset which have empotions
+angry
+digust
+fear
+happy
+neutral
+sad
+surprise
